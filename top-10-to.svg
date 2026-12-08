@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+<title id="title">Top 10 technologies migrated to</title>
+<desc id="desc">Go: 53; ClickHouse: 34; TiDB: 32; SingleStore: 23; PostgreSQL: 21; ScyllaDB: 14; Rust: 12; YugabyteDB: 10; Nomad: 6; TypeScript: 5</desc>
+<rect x="0" y="0" width="1000" height="800" rx="18" fill="#ffffff"/>
+<g font-family="system-ui, Arial, sans-serif" fill="#142c41">
+<text x="40" y="60" font-size="36" font-weight="700">Top 10 technologies migrated to</text>
+<text x="40" y="99" font-size="18" fill="#526579">Number of listed migration records mentioning each technology</text>
+<line x1="250" x2="250" y1="133" y2="678" stroke="#d6dee5"/>
+<g><title>Go: 53</title><text x="236" y="170" font-size="21" text-anchor="end">Go</text>
+<rect x="250" y="148" width="665.00" height="32" rx="5" fill="#167f83"/>
+<text x="927" y="171" font-size="21" font-weight="700">53</text></g>
+<g><title>ClickHouse: 34</title><text x="236" y="224" font-size="21" text-anchor="end">ClickHouse</text>
+<rect x="250" y="202" width="426.60" height="32" rx="5" fill="#167f83"/>
+<text x="688.6037735849056" y="225" font-size="21" font-weight="700">34</text></g>
+<g><title>TiDB: 32</title><text x="236" y="278" font-size="21" text-anchor="end">TiDB</text>
+<rect x="250" y="256" width="401.51" height="32" rx="5" fill="#167f83"/>
+<text x="663.5094339622642" y="279" font-size="21" font-weight="700">32</text></g>
+<g><title>SingleStore: 23</title><text x="236" y="332" font-size="21" text-anchor="end">SingleStore</text>
+<rect x="250" y="310" width="288.58" height="32" rx="5" fill="#167f83"/>
+<text x="550.5849056603773" y="333" font-size="21" font-weight="700">23</text></g>
+<g><title>PostgreSQL: 21</title><text x="236" y="386" font-size="21" text-anchor="end">PostgreSQL</text>
+<rect x="250" y="364" width="263.49" height="32" rx="5" fill="#167f83"/>
+<text x="525.4905660377358" y="387" font-size="21" font-weight="700">21</text></g>
+<g><title>ScyllaDB: 14</title><text x="236" y="440" font-size="21" text-anchor="end">ScyllaDB</text>
+<rect x="250" y="418" width="175.66" height="32" rx="5" fill="#167f83"/>
+<text x="437.66037735849056" y="441" font-size="21" font-weight="700">14</text></g>
+<g><title>Rust: 12</title><text x="236" y="494" font-size="21" text-anchor="end">Rust</text>
+<rect x="250" y="472" width="150.57" height="32" rx="5" fill="#167f83"/>
+<text x="412.566037735849" y="495" font-size="21" font-weight="700">12</text></g>
+<g><title>YugabyteDB: 10</title><text x="236" y="548" font-size="21" text-anchor="end">YugabyteDB</text>
+<rect x="250" y="526" width="125.47" height="32" rx="5" fill="#167f83"/>
+<text x="387.47169811320754" y="549" font-size="21" font-weight="700">10</text></g>
+<g><title>Nomad: 6</title><text x="236" y="602" font-size="21" text-anchor="end">Nomad</text>
+<rect x="250" y="580" width="75.28" height="32" rx="5" fill="#167f83"/>
+<text x="337.2830188679245" y="603" font-size="21" font-weight="700">6</text></g>
+<g><title>TypeScript: 5</title><text x="236" y="656" font-size="21" text-anchor="end">TypeScript</text>
+<rect x="250" y="634" width="62.74" height="32" rx="5" fill="#167f83"/>
+<text x="324.7358490566038" y="657" font-size="21" font-weight="700">5</text></g>
+<text x="40" y="731" font-size="16" fill="#526579">319 listed records · 5 excluded for explicit evidence/attribution uncertainty</text>
+<text x="40" y="758" font-size="16" fill="#526579">Multi-technology stacks count once per technology. Curated reports, not market share.</text>
+</g></svg>

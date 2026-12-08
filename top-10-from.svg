@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+<title id="title">Top 10 technologies migrated from</title>
+<desc id="desc">MySQL: 40; MongoDB: 22; PostgreSQL: 22; Cassandra: 15; Ruby: 15; Elasticsearch: 14; Python: 14; Node.js: 10; PHP: 9; Redis: 8</desc>
+<rect x="0" y="0" width="1000" height="800" rx="18" fill="#ffffff"/>
+<g font-family="system-ui, Arial, sans-serif" fill="#142c41">
+<text x="40" y="60" font-size="36" font-weight="700">Top 10 technologies migrated from</text>
+<text x="40" y="99" font-size="18" fill="#526579">Number of listed migration records mentioning each technology</text>
+<line x1="250" x2="250" y1="133" y2="678" stroke="#d6dee5"/>
+<g><title>MySQL: 40</title><text x="236" y="170" font-size="21" text-anchor="end">MySQL</text>
+<rect x="250" y="148" width="665.00" height="32" rx="5" fill="#bd5a3b"/>
+<text x="927" y="171" font-size="21" font-weight="700">40</text></g>
+<g><title>MongoDB: 22</title><text x="236" y="224" font-size="21" text-anchor="end">MongoDB</text>
+<rect x="250" y="202" width="365.75" height="32" rx="5" fill="#bd5a3b"/>
+<text x="627.75" y="225" font-size="21" font-weight="700">22</text></g>
+<g><title>PostgreSQL: 22</title><text x="236" y="278" font-size="21" text-anchor="end">PostgreSQL</text>
+<rect x="250" y="256" width="365.75" height="32" rx="5" fill="#bd5a3b"/>
+<text x="627.75" y="279" font-size="21" font-weight="700">22</text></g>
+<g><title>Cassandra: 15</title><text x="236" y="332" font-size="21" text-anchor="end">Cassandra</text>
+<rect x="250" y="310" width="249.38" height="32" rx="5" fill="#bd5a3b"/>
+<text x="511.375" y="333" font-size="21" font-weight="700">15</text></g>
+<g><title>Ruby: 15</title><text x="236" y="386" font-size="21" text-anchor="end">Ruby</text>
+<rect x="250" y="364" width="249.38" height="32" rx="5" fill="#bd5a3b"/>
+<text x="511.375" y="387" font-size="21" font-weight="700">15</text></g>
+<g><title>Elasticsearch: 14</title><text x="236" y="440" font-size="21" text-anchor="end">Elasticsearch</text>
+<rect x="250" y="418" width="232.75" height="32" rx="5" fill="#bd5a3b"/>
+<text x="494.75" y="441" font-size="21" font-weight="700">14</text></g>
+<g><title>Python: 14</title><text x="236" y="494" font-size="21" text-anchor="end">Python</text>
+<rect x="250" y="472" width="232.75" height="32" rx="5" fill="#bd5a3b"/>
+<text x="494.75" y="495" font-size="21" font-weight="700">14</text></g>
+<g><title>Node.js: 10</title><text x="236" y="548" font-size="21" text-anchor="end">Node.js</text>
+<rect x="250" y="526" width="166.25" height="32" rx="5" fill="#bd5a3b"/>
+<text x="428.25" y="549" font-size="21" font-weight="700">10</text></g>
+<g><title>PHP: 9</title><text x="236" y="602" font-size="21" text-anchor="end">PHP</text>
+<rect x="250" y="580" width="149.63" height="32" rx="5" fill="#bd5a3b"/>
+<text x="411.625" y="603" font-size="21" font-weight="700">9</text></g>
+<g><title>Redis: 8</title><text x="236" y="656" font-size="21" text-anchor="end">Redis</text>
+<rect x="250" y="634" width="133.00" height="32" rx="5" fill="#bd5a3b"/>
+<text x="395" y="657" font-size="21" font-weight="700">8</text></g>
+<text x="40" y="731" font-size="16" fill="#526579">319 listed records · 5 excluded for explicit evidence/attribution uncertainty</text>
+<text x="40" y="758" font-size="16" fill="#526579">Multi-technology stacks count once per technology. Curated reports, not market share.</text>
+</g></svg>
