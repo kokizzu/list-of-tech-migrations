@@ -214,7 +214,6 @@ Regenerate both charts: `node generate-charts.mjs`.
 ## 2021
 *   [KhanAcademy (scope not verified)](https://youtu.be/je9bC3DZ6tg) (2021) from Python to Golang
 *   [Bing (XAP workflow engine)](https://devblogs.microsoft.com/dotnet/migration-of-bings-workflow-engine-to-net-5/) (2021) from .NET Framework to .NET 5
-
 *   [ownCloud (Infinite Scale file platform)](https://www.heise.de//news/ownCloud-Infinite-Scale-Go-statt-PHP-Microservices-statt-LAMP-5029244.html) (2021) from PHP to Golang
 *   [Percona (Percona Monitoring and Management metrics storage)](https://www.percona.com/blog/2020/12/23/observations-on-better-resource-usage-with-percona-monitoring-and-management-v2-12-0/) [additional reference](https://github.com/VictoriaMetrics/VictoriaMetrics/commit/ede9dd43e84034c1a8fc1080fabfe374b0f9155e) (2021) from Prometheus to VictoriaMetrics
 *   [Aluma (backend development)](https://aluma.io/resources/blog/switching-from-c-to-go-for-backend-development) (2021) from C# to Golang
@@ -266,7 +265,6 @@ Regenerate both charts: `node generate-charts.mjs`.
 ## 2022
 *   [Factors.ai (scope not verified)](https://www.singlestore.com/resources/webinar-turbocharge-your-open-source-db-to-drive-100x-faster-performance-2022-01/) (2022) from PostgreSQL to SingleStore
 *   [Discord (message database)](https://discord.com/blog/how-discord-stores-trillions-of-messages) (2022) from Cassandra to ScyllaDB
-
 *   [Prismatic.io (application hosting)](https://faun.pub/why-we-moved-from-lambda-to-ecs-b84674f31869) (2022) from AWS Lambda to Amazon ECS
 *   [Fleet (file distribution / network egress)](https://blog.fleetdm.com/saving-over-100x-on-egress-switching-from-aws-to-hetzner-169888bd6650) (2022) from AWS to Hetzner
 *   [Ntop (ntopng historical traffic analysis)](https://www.ntop.org/ntop/historical-traffic-analysis-at-scale-using-clickhouse-with-ntopng/?utm_campaign=Social%20media&utm_content=194902279&utm_medium=social&utm_source=twitter&hss_channel=tw-3894792263) (2022) from nindex to Clickhouse
@@ -324,7 +322,6 @@ Regenerate both charts: `node generate-charts.mjs`.
 ## 2024
 *   [eFishery (CDN)](https://www.linkedin.com/feed/update/urn:li:activity:7148876278417215488?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7148876278417215488%29) (2024) from AWS CloudFront to CloudFlare
 *   [Vercel (Turborepo build system)](https://vercel.com/blog/finishing-turborepos-migration-from-go-to-rust) [2023 announcement](https://vercel.com/blog/turborepo-migration-go-rust) [legacy talk](https://www.youtube.com/watch?v=_SzvJJ3_6M0) (2024) from Go to Rust
-
 *   [Ramp (scope not verified)](https://www.youtube.com/watch?v=7BtUgUb4gCs) (2024) from PostgreSQL to Clickhouse
 *   [Infisical (secrets-management database)](https://infisical.com/blog/postgresql-migration-technical) (2024) from MongoDB to PostgreSQL
 *   [Reddit (object metadata database)](https://www.infoq.com/news/2024/03/reddit-metadata-s3-postgres/) (2024) from S3 metadata to Aurora PostgreSQL
@@ -364,7 +361,6 @@ Regenerate both charts: `node generate-charts.mjs`.
 ## 2026
 *   [WhatsApp (wamedia library)](https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/) (2026) from C++ to Rust
 *   [Roc (compiler rewrite; feature parity achieved)](https://rtfeldman.com/rust-to-zig) (2026) from Rust to Zig
-
 *   [NearlyFreeSpeech.NET (nfsncore)](https://blog.nearlyfreespeech.net/2026/04/17/how-and-why-we-rewrote-our-production-c-frontend-infrastructure-in-rust/) (2026) from C++ to Rust
 *   [Snap (cache clusters)](https://valkey.io/blog/managing-connection-storms-in-valkey-at-scale/) (2026) from Redis fork to Valkey
 *   [Clever (log analytics)](https://clickhouse.com/blog/clever-observability-at-scale) (2026) from Datadog to ClickHouse
