@@ -271,6 +271,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [JetBrains (Gradle plugin for IntelliJ Platform)](https://blog.jetbrains.com/platform/2024/07/intellij-platform-gradle-plugin-2-0/) (2021) from Groovy to Kotlin
 *   [Spotify (event-delivery batch processing)](https://engineering.atspotify.com/2021/10/changing-the-wheels-on-a-moving-bus-spotify-event-delivery-migration) (2021) from Hadoop to Scio, Dataproc to Dataflow
 *   [Next.js (default JavaScript and TypeScript transpiler)](https://nextjs.org/blog/next-12) (2021) from Babel to SWC
+*   [ShipBit (company website)](https://www.shipbit.de/blog/migrating-from-sapper-to-svelte-kit) (2021) from Sapper to SvelteKit
 
 ## 2022
 *   [Factors.ai (scope not verified)](https://www.singlestore.com/resources/webinar-turbocharge-your-open-source-db-to-drive-100x-faster-performance-2022-01/) (2022) from PostgreSQL to SingleStore
@@ -301,6 +302,8 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [CloudFlare (log analytics)](https://blog.cloudflare.com/log-analytics-using-clickhouse/) (2022) from ElasticSearch to Clickhouse
 *   [Next.js (default JavaScript minifier)](https://nextjs.org/blog/next-13) (2022) from Terser to SWC
 *   [Cloudflare (origin-facing HTTP proxy; Pingora written in Rust)](https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/) (2022) from NGINX to Pingora
+*   [Escape (security platform frontend; Vue 2)](https://escape.tech/blog/from-vue2-to-svelte/) (2022) from Vue to Svelte
+*   [Appwrite (Console 2.0)](https://medium.com/appwrite-io/announcing-console-2-0-2e0e96891cb0) [repository](https://github.com/appwrite/console) (2022) from in-house frontend library to SvelteKit
 
 ## 2023
 *   [HiFi (analytics workload)](https://clickhouse.com/blog/hifis-migration-from-bigquery-to-clickhouse) (2023) from BigQuery to Clickhouse
@@ -333,6 +336,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Cloudflare (HTML response rewriting module; ROFL)](https://blog.cloudflare.com/rust-nginx-module/) (2023) from C to Rust
 *   [Pydantic (v2 validation core)](https://pydantic.dev/articles/pydantic-v2) [v2 release](https://pydantic.dev/articles/pydantic-v2-final) (2023) from Python to Rust
 *   [37signals (application compute; separate from storage exit)](https://world.hey.com/dhh/we-have-left-the-cloud-251760fb) (2023) from AWS to own-datacenter
+*   [Datawrapper (web application; completed multi-year migration)](https://www.datawrapper.de/blog/migrating-our-web-app-to-sveltekit) (2023) from PHP to NodeJS, jQuery to SvelteKit
 
 ## 2024
 *   [eFishery (CDN)](https://www.linkedin.com/feed/update/urn:li:activity:7148876278417215488?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7148876278417215488%29) (2024) from AWS CloudFront to CloudFlare
@@ -356,6 +360,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Shopify (Shop app database sharding; KateSQL)](https://shopify.engineering/horizontally-scaling-the-rails-backend-of-shop-app-with-vitess) (2024) from MySQL to Vitess
 *   [Uber (shared stateless container orchestration)](https://www.uber.com/us/en/blog/migrating-ubers-compute-platform-to-kubernetes-a-technical-journey/) (2024) from Apache Mesos to Kubernetes
 *   [Zig Software Foundation (website and release downloads)](https://ziglang.org/news/migrate-to-self-hosting/) (2024) from Amazon S3+AWS CloudFront to Hetzner
+*   [Edna (developer note-taking application; Svelte 5)](https://blog.kowalczyk.info/article/c767/porting-a-medium-sized-vue-application-to-svelte-5.html) (2024) from Vue to Svelte
 
 ## 2025
 *   [FlockSafety (scope not verified)](https://www.youtube.com/watch?v=dN4yrzn8Td4) (2025) from RedShift to Clickhouse
@@ -392,3 +397,5 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Trunk (test analytics)](https://clickhouse.com/blog/trunk-clickstack-observability) (2026) from TimescaleDB to ClickHouse
 *   [Trunk (observability)](https://clickhouse.com/blog/trunk-clickstack-observability) (2026) from Datadog to ClickStack
 *   [Front (customer-facing analytics)](https://clickhouse.com/blog/front-elasticsearch-clickhouse) (2026) from Elasticsearch to ClickHouse
+*   [Strawberry Browser (renderer UI)](https://strawberrybrowser.com/updates/beta-0-0-79-updates) [rewrite details](https://strawberrybrowser.com/blog/react-to-svelte) (2026) from React to SvelteKit
+*   [Appwrite (Console IV)](https://appwrite.io/blog/post/announcing-console-iv) (2026) from SvelteKit to TanStack Start+React

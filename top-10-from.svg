@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
 <title id="title">Top 10 technologies migrated from</title>
-<desc id="desc">MySQL: 42; PostgreSQL: 22; MongoDB: 21; Cassandra: 15; Python: 15; Ruby: 15; Elasticsearch: 14; Node.js: 9; PHP: 9; C++: 8</desc>
+<desc id="desc">MySQL: 42; PostgreSQL: 22; MongoDB: 21; Cassandra: 15; Python: 15; Ruby: 15; Elasticsearch: 14; PHP: 10; Node.js: 9; C++: 8</desc>
 <rect x="0" y="0" width="1000" height="800" rx="18" fill="#ffffff"/>
 <g font-family="system-ui, Arial, sans-serif" fill="#142c41">
 <text x="40" y="60" font-size="36" font-weight="700">Top 10 technologies migrated from</text>
@@ -27,15 +27,15 @@
 <g><title>Elasticsearch: 14</title><text x="236" y="494" font-size="21" text-anchor="end">Elasticsearch</text>
 <rect x="250" y="472" width="221.67" height="32" rx="5" fill="#bd5a3b"/>
 <text x="483.66666666666663" y="495" font-size="21" font-weight="700">14</text></g>
-<g><title>Node.js: 9</title><text x="236" y="548" font-size="21" text-anchor="end">Node.js</text>
-<rect x="250" y="526" width="142.50" height="32" rx="5" fill="#bd5a3b"/>
-<text x="404.5" y="549" font-size="21" font-weight="700">9</text></g>
-<g><title>PHP: 9</title><text x="236" y="602" font-size="21" text-anchor="end">PHP</text>
+<g><title>PHP: 10</title><text x="236" y="548" font-size="21" text-anchor="end">PHP</text>
+<rect x="250" y="526" width="158.33" height="32" rx="5" fill="#bd5a3b"/>
+<text x="420.33333333333337" y="549" font-size="21" font-weight="700">10</text></g>
+<g><title>Node.js: 9</title><text x="236" y="602" font-size="21" text-anchor="end">Node.js</text>
 <rect x="250" y="580" width="142.50" height="32" rx="5" fill="#bd5a3b"/>
 <text x="404.5" y="603" font-size="21" font-weight="700">9</text></g>
 <g><title>C++: 8</title><text x="236" y="656" font-size="21" text-anchor="end">C++</text>
 <rect x="250" y="634" width="126.67" height="32" rx="5" fill="#bd5a3b"/>
 <text x="388.6666666666667" y="657" font-size="21" font-weight="700">8</text></g>
-<text x="40" y="731" font-size="16" fill="#526579">341 listed records · 5 excluded for explicit evidence/attribution uncertainty</text>
+<text x="40" y="731" font-size="16" fill="#526579">348 listed records · 5 excluded for explicit evidence/attribution uncertainty</text>
 <text x="40" y="758" font-size="16" fill="#526579">Multi-technology stacks count once per technology. Curated reports, not market share.</text>
 </g></svg>
