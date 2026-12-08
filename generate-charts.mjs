@@ -42,11 +42,18 @@ function renderCharts(markdown){
   for(const line of markdown.split(/\r?\n/)){
     if(!/^\*\s+\[/.test(line))continue;
     records++;
-    const match=line.match(/\)\s+from\s+(.+?)\s+to\s+(.+?)\s*$/i);
+    const match=line.match(/\)\s+from\s+(.+?)\s*$/i);
     if(!match)throw Error("Cannot parse migration: "+line);
     if(/migration direction unverified|migration claim unverified|company attribution unverified|announced\/in progress/i.test(line)){excluded++;continue}
-    for(const [part,counts] of [[match[1],from],[match[2],to]]){
-      for(const tech of split(part))counts.set(tech,(counts.get(tech)||0)+1);
+    const source=new Set(),target=new Set();
+    for(const clause of match[1].split(/,\s+/)){
+      const pair=clause.match(/^(.+?)\s+to\s+(.+)$/i);
+      if(!pair)throw Error("Cannot parse migration pair: "+clause+" in "+line);
+      for(const tech of split(pair[1]))source.add(tech);
+      for(const tech of split(pair[2]))target.add(tech);
+    }
+    for(const [techs,counts] of [[source,from],[target,to]]){
+      for(const tech of techs)counts.set(tech,(counts.get(tech)||0)+1);
     }
   }
   const top=m=>[...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"en")).slice(0,10);

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
 <title id="title">Top 10 technologies migrated to</title>
-<desc id="desc">Go: 53; ClickHouse: 34; TiDB: 33; SingleStore: 23; PostgreSQL: 21; Rust: 16; ScyllaDB: 14; YugabyteDB: 10; Nomad: 6; TypeScript: 5</desc>
+<desc id="desc">Go: 53; ClickHouse: 34; TiDB: 33; SingleStore: 23; PostgreSQL: 21; Rust: 16; ScyllaDB: 14; YugabyteDB: 10; Nomad: 5; TypeScript: 5</desc>
 <rect x="0" y="0" width="1000" height="800" rx="18" fill="#ffffff"/>
 <g font-family="system-ui, Arial, sans-serif" fill="#142c41">
 <text x="40" y="60" font-size="36" font-weight="700">Top 10 technologies migrated to</text>
@@ -30,9 +30,9 @@
 <g><title>YugabyteDB: 10</title><text x="236" y="548" font-size="21" text-anchor="end">YugabyteDB</text>
 <rect x="250" y="526" width="125.47" height="32" rx="5" fill="#167f83"/>
 <text x="387.47169811320754" y="549" font-size="21" font-weight="700">10</text></g>
-<g><title>Nomad: 6</title><text x="236" y="602" font-size="21" text-anchor="end">Nomad</text>
-<rect x="250" y="580" width="75.28" height="32" rx="5" fill="#167f83"/>
-<text x="337.2830188679245" y="603" font-size="21" font-weight="700">6</text></g>
+<g><title>Nomad: 5</title><text x="236" y="602" font-size="21" text-anchor="end">Nomad</text>
+<rect x="250" y="580" width="62.74" height="32" rx="5" fill="#167f83"/>
+<text x="324.7358490566038" y="603" font-size="21" font-weight="700">5</text></g>
 <g><title>TypeScript: 5</title><text x="236" y="656" font-size="21" text-anchor="end">TypeScript</text>
 <rect x="250" y="634" width="62.74" height="32" rx="5" fill="#167f83"/>
 <text x="324.7358490566038" y="657" font-size="21" font-weight="700">5</text></g>

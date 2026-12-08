@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
 <title id="title">Top 10 technologies migrated from</title>
-<desc id="desc">MySQL: 42; MongoDB: 22; PostgreSQL: 22; Cassandra: 15; Python: 15; Ruby: 15; Elasticsearch: 14; Node.js: 10; PHP: 9; C++: 8</desc>
+<desc id="desc">MySQL: 42; PostgreSQL: 22; MongoDB: 21; Cassandra: 15; Python: 15; Ruby: 15; Elasticsearch: 14; Node.js: 9; PHP: 9; C++: 8</desc>
 <rect x="0" y="0" width="1000" height="800" rx="18" fill="#ffffff"/>
 <g font-family="system-ui, Arial, sans-serif" fill="#142c41">
 <text x="40" y="60" font-size="36" font-weight="700">Top 10 technologies migrated from</text>
@@ -9,12 +9,12 @@
 <g><title>MySQL: 42</title><text x="236" y="170" font-size="21" text-anchor="end">MySQL</text>
 <rect x="250" y="148" width="665.00" height="32" rx="5" fill="#bd5a3b"/>
 <text x="927" y="171" font-size="21" font-weight="700">42</text></g>
-<g><title>MongoDB: 22</title><text x="236" y="224" font-size="21" text-anchor="end">MongoDB</text>
+<g><title>PostgreSQL: 22</title><text x="236" y="224" font-size="21" text-anchor="end">PostgreSQL</text>
 <rect x="250" y="202" width="348.33" height="32" rx="5" fill="#bd5a3b"/>
 <text x="610.3333333333333" y="225" font-size="21" font-weight="700">22</text></g>
-<g><title>PostgreSQL: 22</title><text x="236" y="278" font-size="21" text-anchor="end">PostgreSQL</text>
-<rect x="250" y="256" width="348.33" height="32" rx="5" fill="#bd5a3b"/>
-<text x="610.3333333333333" y="279" font-size="21" font-weight="700">22</text></g>
+<g><title>MongoDB: 21</title><text x="236" y="278" font-size="21" text-anchor="end">MongoDB</text>
+<rect x="250" y="256" width="332.50" height="32" rx="5" fill="#bd5a3b"/>
+<text x="594.5" y="279" font-size="21" font-weight="700">21</text></g>
 <g><title>Cassandra: 15</title><text x="236" y="332" font-size="21" text-anchor="end">Cassandra</text>
 <rect x="250" y="310" width="237.50" height="32" rx="5" fill="#bd5a3b"/>
 <text x="499.5" y="333" font-size="21" font-weight="700">15</text></g>
@@ -27,9 +27,9 @@
 <g><title>Elasticsearch: 14</title><text x="236" y="494" font-size="21" text-anchor="end">Elasticsearch</text>
 <rect x="250" y="472" width="221.67" height="32" rx="5" fill="#bd5a3b"/>
 <text x="483.66666666666663" y="495" font-size="21" font-weight="700">14</text></g>
-<g><title>Node.js: 10</title><text x="236" y="548" font-size="21" text-anchor="end">Node.js</text>
-<rect x="250" y="526" width="158.33" height="32" rx="5" fill="#bd5a3b"/>
-<text x="420.33333333333337" y="549" font-size="21" font-weight="700">10</text></g>
+<g><title>Node.js: 9</title><text x="236" y="548" font-size="21" text-anchor="end">Node.js</text>
+<rect x="250" y="526" width="142.50" height="32" rx="5" fill="#bd5a3b"/>
+<text x="404.5" y="549" font-size="21" font-weight="700">9</text></g>
 <g><title>PHP: 9</title><text x="236" y="602" font-size="21" text-anchor="end">PHP</text>
 <rect x="250" y="580" width="142.50" height="32" rx="5" fill="#bd5a3b"/>
 <text x="404.5" y="603" font-size="21" font-weight="700">9</text></g>
