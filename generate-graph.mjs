@@ -62,7 +62,7 @@ function renderGraph(markdown) {
   const edgeCount=groupList.reduce((s,g)=>s+g.rows.length,0);
   const counted=groupList.reduce((s,g)=>s+g.total,0);
   if(counted!==entries.length)throw Error("Count mismatch");
-  const gap=18,margin=28,cardWidth=446,columnCount=4,header=164;
+  const gap=18,margin=28,cardWidth=446,columnCount=6,header=164;
   const columns=Array.from({length:columnCount},()=>({height:0,groups:[]}));
   for (const g of groupList){
     const col=columns.reduce((a,b)=>a.height<=b.height?a:b);
