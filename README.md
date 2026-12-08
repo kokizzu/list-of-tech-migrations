@@ -61,6 +61,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Facebook (chat backend; migration claim unverified)](https://www.quora.com/When-did-Facebook-switch-away-from-using-Erlang-for-Facebook-Chat) [Chat](https://www.facebook.com/notes/facebook-engineering/chat-stability-and-scalability/51412338919/) (2014) from Erlang to C++
 *   [Grab (scope not verified)](https://www.youtube.com/watch?v=L688sHqXL2A) (2014) from Ruby/NodeJS to Golang
 *   [CloudFlare (analytics database)](https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/) (2014) from PostgreSQL to CitusDB
+*   [Instagram (production infrastructure)](https://www.usenix.org/blog/how-instagram-scaling-its-infrastructure-across-ocean) (2014) from AWS to own-datacenter
 
 ## 2015
 *   [Auth0 (log aggregation)](https://tomasz.janczuk.org/2015/09/from-kafka-to-zeromq-for-log-aggregation.html) (2015) from Apache Kafka to ZeroMQ
@@ -106,6 +107,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [BlueShift (real-time analytics)](https://www.singlestore.com/blog/blueshift-succeeding-with-real-time-analytics/) (2017) from MSSQLServer to SingleStore
 *   [Myntra (real-time data ingestion)](https://www.singlestore.com/blog/guest-post-real-time-big-data-ingestion-with-meterial/) (2017) from RedShift to SingleStore
 *   [TreeScale (scope not verified)](https://medium.com/hackernoon/5-reasons-why-we-switched-from-python-to-go-4414d5f42690) (2017) from Python to Golang
+*   [Mozilla Firefox (CSS style engine; Stylo)](https://hacks.mozilla.org/2017/08/inside-a-super-fast-css-engine-quantum-css-aka-stylo/) [Firefox 57 release](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/57) (2017) from C++ to Rust
 
 ## 2018
 *   [AppTree (mobile application codebase)](https://www.youtube.com/watch?v=GpLb2XvKv20&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5&index=4) (2018) from Java/Kotlin/ObjC/Swift to Dart
@@ -129,6 +131,9 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Pandora (scope not verified)](https://www.singlestore.com/blog/pandora/) (2018) from Hadoop to SingleStore
 *   [Twitch (backend monolith decomposition)](https://blog.twitch.tv/en/2022/04/12/breaking-the-monolith-at-twitch-part-2/) (2018) from Ruby to Golang
 *   [Kairos (API backend)](https://www.kairos.com/blog/php-to-go-how-we-boosted-api-performance-by-8x) (2018) from PHP to Golang
+*   [Spotify (production data centers)](https://engineering.atspotify.com/2019/12/views-from-the-cloud-a-history-of-spotifys-journey-to-the-cloud-part-1-2) (2018) from own-datacenter to Google Cloud
+*   [Figma (performance-sensitive multiplayer server code)](https://www.figma.com/blog/rust-in-production-at-figma/) (2018) from TypeScript to Rust
+*   [Facebook Messenger (message storage)](https://engineering.fb.com/2018/06/26/core-infra/migrating-messenger-storage-to-optimize-performance/) (2018) from HBase to MyRocks
 
 ## 2019
 *   [AppsFlyer (API gateway)](https://www.infoq.com/articles/api-gateway-clojure-golang) (2019) from Clojure to Golang
@@ -160,6 +165,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [GumGum (digital-advertising NoSQL workload)](https://medium.com/gumgum-tech/moving-to-amazon-dynamodb-from-hosted-cassandra-a-leap-towards-60-cost-saving-per-year-7eac8ac3bd55) (2019) from Cassandra to DynamoDB
 *   [Insider (scope not verified)](https://dev.to/ebaykann/how-we-moved-from-ruby-to-go-and-decrease-our-cost-by-1400-and-increased-response-time-by-500-2onj) (2019) from Ruby to Golang
 *   [Twitch (web frontend monolith decomposition)](https://blog.twitch.tv/en/2022/03/30/breaking-the-monolith-at-twitch/) (2019) from EmberJS to ReactJS
+*   [Facebook (monorepo source-control backend)](https://engineering.fb.com/2021/04/29/developer-tools/rust/) (2019) from Mercurial to Mononoke
 
 ## 2020
 *   [Discord (Read States service)](https://blog.discordapp.com/why-discord-is-switching-from-go-to-rust) (2020) from Golang to Rust
@@ -210,6 +216,7 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [SpaceCloud (API protocol)](https://blog.space-cloud.io/posts/why-we-moved-from-grpc-to-graphql/) (2020) from gRPC to GraphQL
 *   [Sudo (frontend; company attribution unverified)](https://betterprogramming.pub/why-we-moved-from-react-to-svelte-f20afb1dc5d5) (2020) from React to Svelte
 *   [LoginRadius (scope not verified)](https://www.loginradius.com/blog/engineering/a-journey-from-node-to-golang/) (2020) from NodeJS to Golang
+*   [Slack (database sharding; 99% of query load at publication)](https://slack.engineering/scaling-datastores-at-slack-with-vitess/) (2020) from MySQL to Vitess
 
 ## 2021
 *   [KhanAcademy (scope not verified)](https://youtu.be/je9bC3DZ6tg) (2021) from Python to Golang
@@ -261,6 +268,9 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Dream11 (scope not verified)](https://aerospike.com/resources/videos/dream11-architecting-scale-with-aerospike/) (2021) from Elasticache Redis to Aerospike
 *   [AirTel (scope not verified)](https://aerospike.com/customers/airtel/) (2021) from Oracle TimesTen to Aerospike
 *   [PostHog (product analytics)](https://www.youtube.com/watch?v=6IwLWEx_mg4) (2021) from PostgreSQL to Clickhouse
+*   [JetBrains (Gradle plugin for IntelliJ Platform)](https://blog.jetbrains.com/platform/2024/07/intellij-platform-gradle-plugin-2-0/) (2021) from Groovy to Kotlin
+*   [Spotify (event-delivery batch processing)](https://engineering.atspotify.com/2021/10/changing-the-wheels-on-a-moving-bus-spotify-event-delivery-migration) (2021) from Hadoop+Dataproc to Dataflow+Scio
+*   [Next.js (default JavaScript and TypeScript transpiler)](https://nextjs.org/blog/next-12) (2021) from Babel to SWC
 
 ## 2022
 *   [Factors.ai (scope not verified)](https://www.singlestore.com/resources/webinar-turbocharge-your-open-source-db-to-drive-100x-faster-performance-2022-01/) (2022) from PostgreSQL to SingleStore
@@ -289,6 +299,8 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [TheirStack.com (text search)](https://www.tinybird.co/blog-posts/text-search-at-scale-with-clickhouse) (2022) from PostgreSQL to Clickhouse
 *   [Matrix (Dendrite Matrix homeserver messaging)](https://www.synadia.com/blog/dendrite-project-moves-from-kafka-to-nats) (2022) from Kafka to NATS
 *   [CloudFlare (log analytics)](https://blog.cloudflare.com/log-analytics-using-clickhouse/) (2022) from ElasticSearch to Clickhouse
+*   [Next.js (default JavaScript minifier)](https://nextjs.org/blog/next-13) (2022) from Terser to SWC
+*   [Cloudflare (origin-facing HTTP proxy; Pingora written in Rust)](https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/) (2022) from NGINX to Pingora
 
 ## 2023
 *   [HiFi (analytics workload)](https://clickhouse.com/blog/hifis-migration-from-bigquery-to-clickhouse) (2023) from BigQuery to Clickhouse
@@ -318,6 +330,9 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Tencent (scope not verified)](https://www.reddit.com/r/datascience/comments/11mgmf1/tencent_data_engineer_why_we_go_from_clickhouse/) (2023) from Clickhouse to ApacheDoris
 *   [Ongage (real-time email marketing analytics)](https://clickhouse.com/blog/ongages-strategic-shift-to-clickhouse-for-real-time-email-marketing) (2023) from MySQL to Clickhouse
 *   [Digger (product implementation)](https://medium.com/@DiggerHQ/we-rewrote-our-product-in-go-from-scratch-a0e9cbba193e) (2023) from Python to Golang
+*   [Cloudflare (HTML response rewriting module; ROFL)](https://blog.cloudflare.com/rust-nginx-module/) (2023) from C to Rust
+*   [Pydantic (v2 validation core)](https://pydantic.dev/articles/pydantic-v2) [v2 release](https://pydantic.dev/articles/pydantic-v2-final) (2023) from Python to Rust
+*   [37signals (application compute; separate from storage exit)](https://world.hey.com/dhh/we-have-left-the-cloud-251760fb) (2023) from AWS to own-datacenter
 
 ## 2024
 *   [eFishery (CDN)](https://www.linkedin.com/feed/update/urn:li:activity:7148876278417215488?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7148876278417215488%29) (2024) from AWS CloudFront to CloudFlare
@@ -338,6 +353,9 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [trip.com (log storage)](https://clickhouse.com/blog/how-trip.com-migrated-from-elasticsearch-and-built-a-50pb-logging-solution-with-clickhouse) (2024) from ElasticSearch to Clickhouse
 *   [Didi (log storage)](https://clickhouse.com/blog/didi-migrates-from-elasticsearch-to-clickHouse-for-a-new-generation-log-storage-system) (2024) from ElasticSearch to Clickhouse
 *   [Figma (frontend codebase)](https://www.figma.com/blog/figmas-journey-to-typescript-compiling-away-our-custom-programming-language/) (2024) from Skew to Typescript
+*   [Shopify (Shop app database sharding; KateSQL)](https://shopify.engineering/horizontally-scaling-the-rails-backend-of-shop-app-with-vitess) (2024) from MySQL to Vitess
+*   [Uber (shared stateless container orchestration)](https://www.uber.com/us/en/blog/migrating-ubers-compute-platform-to-kubernetes-a-technical-journey/) (2024) from Apache Mesos to Kubernetes
+*   [Zig Software Foundation (website and release downloads)](https://ziglang.org/news/migrate-to-self-hosting/) (2024) from Amazon S3+AWS CloudFront to Hetzner
 
 ## 2025
 *   [FlockSafety (scope not verified)](https://www.youtube.com/watch?v=dN4yrzn8Td4) (2025) from RedShift to Clickhouse
@@ -357,6 +375,10 @@ Regenerate both charts: `node generate-charts.mjs`.
 *   [Uber (ETL and interactive queries)](https://www.uber.com/us/en/blog/how-uber-migrated-from-hive-to-spark-sql-for-etl-workloads/) (2025) from Hive to Spark SQL
 *   [Grab (Counter Service)](https://engineering.grab.com/counter-service-how-we-rewrote-it-in-rust) (2025) from Go to Rust
 *   [Geocodio (request logging)](https://www.geocod.io/code-and-coordinates/2025-10-07-from-millions-to-billions) (2025) from MariaDB to ClickHouse+Kafka+Vector
+*   [Mozilla Firefox (canonical source repository)](https://discourse.mozilla.org/t/engineering-effectiveness-newsletter-q2-2025-edition/144506) (2025) from Mercurial to Git
+*   [Mozilla Firefox (build configuration; old-configure removal)](https://discourse.mozilla.org/t/engineering-effectiveness-newsletter-q2-2025-edition/144506) (2025) from Shell script to Python
+*   [Plaid (relational database platform; 100 services)](https://deno.com/blog/how-plaid-migrated-critical-services-with-deno) (2025) from Aurora MySQL to TiDB
+*   [Next.js (default development and production bundler)](https://nextjs.org/blog/next-16) (2025) from Webpack to Turbopack
 
 ## 2026
 *   [WhatsApp (wamedia library)](https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/) (2026) from C++ to Rust
