@@ -7,7 +7,11 @@ list of public tech migrations (create a PR to if you have correction or additio
 * discuss here: [reddit thread](https://www.reddit.com/r/programming/comments/otqxp8/list_of_tech_migrations/) / [ycombinator discussion](https://news.ycombinator.com/item?id=27993194)
 
 ## graph
-![graph](./list-of-tech-migrations.png)
+![Weighted directed migration graph](./list-of-tech-migrations.svg)
+
+Each directed source → destination pair has a single arrow; thicker lines mean more listed migration records. Counts are based on this curated README, not market share or unique companies. Compound stacks are kept together to avoid inventing individual technology-to-technology migrations. Common spelling variants (such as Go/Golang, Postgres/PostgreSQL, and Clickhouse/ClickHouse) are normalized for the graph only.
+
+[Full-size SVG](./list-of-tech-migrations.svg) · [Legacy PNG](./list-of-tech-migrations.png) · Regenerate with `node generate-graph.mjs`.
 
 ## 2005
 *   [Reddit](https://redditblog.com/2005/12/05/on-lisp/) (2005) from CommonLISP to Python
@@ -306,7 +310,7 @@ list of public tech migrations (create a PR to if you have correction or additio
 *   [LinkedIn](https://www.infoq.com/news/2023/07/linkedin-protocol-buffers-restli/) (2023) from JSON to ProtoBuf
 *   [Bookshop.org](https://encore.dev/customers/bookshop) (2023) from RubyOnRails to Golang+Encore
 *   [Lizza](https://encore.dev/customers/lizza) (2023) from Firebase to Encore
-*   [InfluxData](https://www.influxdata.com/blog/the-plan-for-influxdb-3-0-open-source/) (2023) fom Golang to Rust
+*   [InfluxData](https://www.influxdata.com/blog/the-plan-for-influxdb-3-0-open-source/) (2023) from Golang to Rust
 *   [FileWave](https://www.synadia.com/blog/filewave-why-we-moved-from-zeromq-to-nats) (2023) from ZeroMQ to NATS
 *   [StackOverflow](https://stackoverflow.blog/2023/10/31/why-stack-overflow-is-embracing-svelte/) (2023) from jQuery to Svelte
 *   [NicelandVPN](https://discord.com/channels/1042734330029547630/1149257802611699743/1149257802611699743) (2023) from Electron to Wails.io
@@ -349,3 +353,21 @@ list of public tech migrations (create a PR to if you have correction or additio
 *   [Chartmetric](https://www.youtube.com/watch?v=DdTCFrMhbTE) (2025) from AuroraRDS+Slowflake+ElasticSearch+Airflow to Clickhouse
 *   [FinBox](https://www.youtube.com/watch?v=PghysB5KYXU) (2025) from Airflow+DataBricks+SnowFlake+RedShift to Debezium+Kafka+VectorDev+ClickHouse
 *   [GitLab](https://clickhouse.com/blog/how-gitlab-uses-clickhouse-to-scale-analytical-workloads?rdt_cid=5217830554598346520&utm_campaign=reddit-awareness&utm_medium=paid-social&utm_source=reddit) (2025) from PostgreSQL to Clickhouse
+*   [Airbnb (React component tests)](https://airbnb.tech/infrastructure/accelerating-large-scale-test-migration-with-llms/) (2025) from Enzyme to React Testing Library
+*   [Prisma ORM (native query engine)](https://www.prisma.io/blog/from-rust-to-typescript-a-new-chapter-for-prisma-orm) (2025) from Rust to TypeScript+WASM
+*   [Muse](https://valkey.io/blog/upgrade-stories-vol1/) (2025) from Redis to Valkey
+*   [Uber (ETL and interactive queries)](https://www.uber.com/us/en/blog/how-uber-migrated-from-hive-to-spark-sql-for-etl-workloads/) (2025) from Hive to Spark SQL
+*   [Grab (Counter Service)](https://engineering.grab.com/counter-service-how-we-rewrote-it-in-rust) (2025) from Go to Rust
+*   [Geocodio (request logging)](https://www.geocod.io/code-and-coordinates/2025-10-07-from-millions-to-billions) (2025) from MariaDB to ClickHouse+Kafka+Vector
+
+## 2026
+*   [WhatsApp (wamedia library)](https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/) (2026) from C++ to Rust
+*   [NearlyFreeSpeech.NET (nfsncore)](https://blog.nearlyfreespeech.net/2026/04/17/how-and-why-we-rewrote-our-production-c-frontend-infrastructure-in-rust/) (2026) from C++ to Rust
+*   [Snap (cache clusters)](https://valkey.io/blog/managing-connection-storms-in-valkey-at-scale/) (2026) from Redis fork to Valkey
+*   [Clever (log analytics)](https://clickhouse.com/blog/clever-observability-at-scale) (2026) from Datadog to ClickHouse
+*   [Bun (Zig codebase; released in v1.4)](https://bun.com/blog/bun-in-rust) (2026) from Zig to Rust
+*   [Harbor (internal cache)](https://valkey.io/blog/harbor-chose-valkey/) (2026) from Redis to Valkey
+*   [GitHub Copilot (agent runtime)](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/) (2026) from TypeScript to Rust
+*   [Trunk (test analytics)](https://clickhouse.com/blog/trunk-clickstack-observability) (2026) from TimescaleDB to ClickHouse
+*   [Trunk (observability)](https://clickhouse.com/blog/trunk-clickstack-observability) (2026) from Datadog to ClickHouse Observability
+*   [Front (customer-facing analytics)](https://clickhouse.com/blog/front-elasticsearch-clickhouse) (2026) from Elasticsearch to ClickHouse
